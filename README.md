@@ -1,6 +1,6 @@
 # Monika S J - Professional Portfolio
 
-Welcome to the personal portfolio website of **Monika S J**, B.Sc. Information Systems Pursuing Student at **Kongu Engineering College**.
+Welcome to the personal portfolio website of **Monika S J**, B.Sc. Information Systems Student at **Kongu Engineering College**.
 
 ## 🌟 About Monika
 - **Degree:** B.Sc. Information Systems (2023 - 2026)
