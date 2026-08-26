@@ -3,447 +3,59 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me - Monika | Information Systems Professional</title>
-    <meta name="description" content="Discover Monika's journey as an Information Systems professional - from academic excellence to real-world problem solving through innovative database solutions." />
-    <link rel="stylesheet" href="../css/main.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fmonikapor4542back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+    <title>About Me | Monika S J</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
-<body class="bg-background font-source-sans">
-    <!-- Navigation Header -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-primary-200 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <!-- Logo -->
-                <div class="flex-shrink-0">
-                    <a href="hero_landing_section.html" class="text-2xl font-inter font-bold text-primary">
-                        <span class="text-gradient">Monika</span>
-                    </a>
-                </div>
-                
-                <!-- Desktop Navigation -->
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-8">
-                        <a href="hero_landing_section.html" class="text-text-secondary hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Home</a>
-                        <a href="about_me_ecosystem.html" class="text-primary font-semibold border-b-2 border-secondary px-3 py-2 text-sm font-medium">About</a>
-                        <a href="technical_expertise_hub.html" class="text-text-secondary hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Skills</a>
-                        <a href="project_showcase_portfolio.html" class="text-text-secondary hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Projects</a>
-                        <a href="academic_journey_certifications.html" class="text-text-secondary hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Education</a>
-                    </div>
-                </div>
-                
-                <!-- Mobile menu button -->
-                <div class="md:hidden">
-                    <button id="mobile-menu-button" class="text-text-secondary hover:text-primary focus:outline-none focus:text-primary transition-colors duration-200">
-                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-primary-200">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="hero_landing_section.html" class="text-text-secondary hover:text-primary hover:bg-primary-50 block px-3 py-2 text-base font-medium rounded-md transition-colors duration-200">Home</a>
-                <a href="about_me_ecosystem.html" class="text-primary font-semibold bg-primary-50 block px-3 py-2 text-base font-medium rounded-md">About</a>
-                <a href="technical_expertise_hub.html" class="text-text-secondary hover:text-primary hover:bg-primary-50 block px-3 py-2 text-base font-medium rounded-md transition-colors duration-200">Skills</a>
-                <a href="project_showcase_portfolio.html" class="text-text-secondary hover:text-primary hover:bg-primary-50 block px-3 py-2 text-base font-medium rounded-md transition-colors duration-200">Projects</a>
-                <a href="academic_journey_certifications.html" class="text-text-secondary hover:text-primary hover:bg-primary-50 block px-3 py-2 text-base font-medium rounded-md transition-colors duration-200">Education</a>
+<body class="bg-slate-950 text-slate-100 font-sans">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center h-16">
+            <a href="../../index.html" class="text-xl font-bold text-white flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-sm">M</span> Monika S J
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="../../index.html" class="text-slate-300 hover:text-indigo-400">Home</a>
+                <a href="../../index.html#about" class="text-indigo-400 font-semibold">About</a>
+                <a href="../../index.html#skills" class="text-slate-300 hover:text-indigo-400">Skills</a>
+                <a href="../../index.html#projects" class="text-slate-300 hover:text-indigo-400">Projects</a>
+                <a href="../../index.html#education" class="text-slate-300 hover:text-indigo-400">Education</a>
             </div>
         </div>
     </nav>
 
-    <!-- About Me Ecosystem Section -->
-    <section class="pt-20 pb-16 bg-gradient-to-br from-primary-50 via-white to-secondary-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-inter font-bold text-primary mb-6">
-                    About <span class="text-gradient">Me</span>
-                </h1>
-                <p class="text-xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
-                    Bridging the gap between theoretical knowledge and practical innovation in Information Systems
-                </p>
-            </div>
+    <main class="pt-24 pb-16 px-6 max-w-4xl mx-auto space-y-12">
+        <div class="text-center space-y-3">
+            <h1 class="text-4xl font-bold text-white">About Monika S J</h1>
+            <p class="text-slate-400">B.Sc. Information Systems Student • Kongu Engineering College</p>
+        </div>
 
-            <!-- Personal Story & Introduction -->
-            <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
-                <!-- Content Column -->
-                <div class="space-y-8">
-                    <div class="space-y-6">
-                        <h2 class="text-3xl font-inter font-bold text-primary">My Journey in Technology</h2>
-                        <div class="space-y-4 text-lg text-text-secondary leading-relaxed">
-                            <p>
-                                Hello! I'm Monika, an Information Systems student with a deep passion for database management and systems development. My journey began with a simple curiosity about how data shapes our digital world, and it has evolved into a dedicated pursuit of creating efficient, scalable solutions that solve real-world problems.
-                            </p>
-                            <p>
-                                Currently pursuing my degree in Information Systems, I've maintained a strong academic record with a <span class="font-semibold text-accent">CGPA of 8.5</span>, reflecting my commitment to excellence and continuous learning. But beyond the numbers, what drives me is the opportunity to transform complex data challenges into elegant, user-friendly solutions.
-                            </p>
-                            <p>
-                                My approach combines technical precision with genuine human connection. I believe that the best technology solutions are those that not only work flawlessly but also enhance the user experience and create meaningful impact in people's lives.
-                            </p>
-                        </div>
-                    </div>
+        <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl space-y-6">
+            <h2 class="text-2xl font-bold text-indigo-400">Career Objective</h2>
+            <p class="text-slate-300 leading-relaxed text-lg italic bg-slate-950 p-6 rounded-xl border border-slate-800">
+                "To work sincerely and put in my best efforts to learn and contribute to the company. I aim to enhance my technical, conceptual, and interpersonal skills by working in an organization that provides opportunities for growth and meaningful contribution."
+            </p>
 
-                    <!-- Achievement Highlight -->
-                    <div class="bg-gradient-to-r from-accent-50 to-secondary-50 rounded-2xl p-6 border border-accent-200">
-                        <div class="flex items-center space-x-4">
-                            <div class="bg-accent text-white rounded-full p-3">
-                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <h3 class="font-inter font-semibold text-primary">Academic Excellence</h3>
-                                <p class="text-text-secondary">Consistently ranking in top 15% of Information Systems cohort</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="grid md:grid-cols-2 gap-6 pt-4">
+                <div class="space-y-2">
+                    <h3 class="font-bold text-white">Contact Info</h3>
+                    <p class="text-slate-400 text-sm"><i class="fas fa-envelope text-indigo-400 mr-2"></i> monikajeyasudha@gmail.com</p>
+                    <p class="text-slate-400 text-sm"><i class="fas fa-phone-alt text-teal-400 mr-2"></i> +91 9150561041</p>
+                    <p class="text-slate-400 text-sm"><i class="fab fa-github text-purple-400 mr-2"></i> github.com/monika15671</p>
                 </div>
-
-                <!-- Image Column -->
-                <div class="flex justify-center lg:justify-end">
-                    <div class="relative">
-                        <div class="w-80 h-96 lg:w-96 lg:h-[28rem] relative">
-                            <!-- Background Elements -->
-                            <div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-3xl rotate-3"></div>
-                            <div class="absolute inset-0 bg-gradient-to-br from-accent/20 to-primary/20 rounded-3xl -rotate-3"></div>
-                            
-                            <!-- Main Image -->
-                            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Monika working on database systems in academic setting" class="relative z-10 w-full h-full object-cover rounded-3xl shadow-large" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2788&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
-                            
-                            <!-- Floating Stats -->
-                            <div class="absolute -top-4 -right-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 shadow-medium">
-                                <div class="text-center">
-                                    <div class="text-2xl font-bold text-accent">8.5</div>
-                                    <div class="text-sm text-text-secondary">CGPA</div>
-                                </div>
-                            </div>
-                            
-                            <div class="absolute -bottom-4 -left-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 shadow-medium">
-                                <div class="text-center">
-                                    <div class="text-2xl font-bold text-secondary">15+</div>
-                                    <div class="text-sm text-text-secondary">Projects</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Career Philosophy -->
-            <div class="mb-20">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-inter font-bold text-primary mb-4">My Philosophy</h2>
-                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
-                        "Technology should solve real problems, not create new ones"
-                    </p>
-                </div>
-
-                <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-soft border border-primary-100">
-                    <div class="grid md:grid-cols-3 gap-8">
-                        <div class="text-center space-y-4">
-                            <div class="bg-primary text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto">
-                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
-                                </svg>
-                            </div>
-                            <h3 class="text-xl font-inter font-semibold text-primary">Innovation</h3>
-                            <p class="text-text-secondary">
-                                Constantly exploring new approaches to database optimization and system design, always seeking more efficient solutions.
-                            </p>
-                        </div>
-
-                        <div class="text-center space-y-4">
-                            <div class="bg-secondary text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto">
-                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-                                </svg>
-                            </div>
-                            <h3 class="text-xl font-inter font-semibold text-primary">Collaboration</h3>
-                            <p class="text-text-secondary">
-                                Believing that the best solutions emerge from diverse perspectives and cross-functional teamwork.
-                            </p>
-                        </div>
-
-                        <div class="text-center space-y-4">
-                            <div class="bg-accent text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto">
-                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                                </svg>
-                            </div>
-                            <h3 class="text-xl font-inter font-semibold text-primary">Impact</h3>
-                            <p class="text-text-secondary">
-                                Focused on creating solutions that not only work technically but also provide genuine value to users and organizations.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Academic Journey Timeline -->
-            <div class="mb-20">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-inter font-bold text-primary mb-4">Academic Journey</h2>
-                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
-                        Key milestones that shaped my understanding of Information Systems
-                    </p>
-                </div>
-
-                <div class="relative">
-                    <!-- Timeline Line -->
-                    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-primary via-secondary to-accent rounded-full"></div>
-
-                    <!-- Timeline Items -->
-                    <div class="space-y-12">
-                        <!-- 2022 - Started Information Systems -->
-                        <div class="relative flex items-center">
-                            <div class="flex-1 pr-8 text-right">
-                                <div class="bg-white rounded-xl p-6 shadow-soft border border-primary-100 hover-lift">
-                                    <div class="text-sm text-accent font-semibold mb-2">2022</div>
-                                    <h3 class="text-xl font-inter font-semibold text-primary mb-3">Started Information Systems Program</h3>
-                                    <p class="text-text-secondary">
-                                        Began my journey with foundational courses in database design, systems analysis, and programming fundamentals.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-medium"></div>
-                            <div class="flex-1 pl-8"></div>
-                        </div>
-
-                        <!-- 2023 - Database Specialization -->
-                        <div class="relative flex items-center">
-                            <div class="flex-1 pr-8"></div>
-                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-white shadow-medium"></div>
-                            <div class="flex-1 pl-8">
-                                <div class="bg-white rounded-xl p-6 shadow-soft border border-primary-100 hover-lift">
-                                    <div class="text-sm text-accent font-semibold mb-2">2023</div>
-                                    <h3 class="text-xl font-inter font-semibold text-primary mb-3">Database Management Specialization</h3>
-                                    <p class="text-text-secondary">
-                                        Deep dive into advanced DBMS concepts, query optimization, and database architecture design.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2024 - Systems Development -->
-                        <div class="relative flex items-center">
-                            <div class="flex-1 pr-8 text-right">
-                                <div class="bg-white rounded-xl p-6 shadow-soft border border-primary-100 hover-lift">
-                                    <div class="text-sm text-accent font-semibold mb-2">2024</div>
-                                    <h3 class="text-xl font-inter font-semibold text-primary mb-3">Systems Development Focus</h3>
-                                    <p class="text-text-secondary">
-                                        Advanced coursework in system architecture, UI/UX principles, and full-stack development methodologies.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-accent rounded-full border-4 border-white shadow-medium"></div>
-                            <div class="flex-1 pl-8"></div>
-                        </div>
-
-                        <!-- 2025 - Current Focus -->
-                        <div class="relative flex items-center">
-                            <div class="flex-1 pr-8"></div>
-                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-gradient-to-r from-primary to-secondary rounded-full border-4 border-white shadow-medium animate-pulse"></div>
-                            <div class="flex-1 pl-8">
-                                <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-6 shadow-soft border border-secondary-200 hover-lift">
-                                    <div class="text-sm text-accent font-semibold mb-2">2025 - Present</div>
-                                    <h3 class="text-xl font-inter font-semibold text-primary mb-3">Advanced Projects & Career Preparation</h3>
-                                    <p class="text-text-secondary">
-                                        Working on complex database optimization projects while preparing for industry transition with hands-on experience.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Personal Values Cards -->
-            <div class="mb-20">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-inter font-bold text-primary mb-4">Core Values</h2>
-                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
-                        The principles that guide my approach to technology and professional growth
-                    </p>
-                </div>
-
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Growth Mindset -->
-                    <div class="card hover-lift">
-                        <div class="bg-primary-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">Growth Mindset</h3>
-                        <p class="text-text-secondary">
-                            Embracing challenges as opportunities to learn and continuously expanding my technical expertise through hands-on practice.
-                        </p>
-                    </div>
-
-                    <!-- Technical Excellence -->
-                    <div class="card hover-lift">
-                        <div class="bg-secondary-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">Technical Excellence</h3>
-                        <p class="text-text-secondary">
-                            Committed to writing clean, efficient code and designing robust database systems that stand the test of time.
-                        </p>
-                    </div>
-
-                    <!-- User-Centric Approach -->
-                    <div class="card hover-lift">
-                        <div class="bg-accent-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">User-Centric Design</h3>
-                        <p class="text-text-secondary">
-                            Always considering the end-user experience when designing systems, ensuring technology serves people effectively.
-                        </p>
-                    </div>
-
-                    <!-- Collaborative Spirit -->
-                    <div class="card hover-lift">
-                        <div class="bg-primary-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">Collaborative Spirit</h3>
-                        <p class="text-text-secondary">
-                            Believing that diverse teams create better solutions and actively seeking opportunities to learn from others.
-                        </p>
-                    </div>
-
-                    <!-- Problem Solving -->
-                    <div class="card hover-lift">
-                        <div class="bg-secondary-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100-4m0 4v2m0-6V4"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">Analytical Thinking</h3>
-                        <p class="text-text-secondary">
-                            Breaking down complex problems into manageable components and finding systematic solutions through data-driven approaches.
-                        </p>
-                    </div>
-
-                    <!-- Continuous Learning -->
-                    <div class="card hover-lift">
-                        <div class="bg-accent-50 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-inter font-semibold text-primary mb-3">Lifelong Learning</h3>
-                        <p class="text-text-secondary">
-                            Staying current with emerging technologies and industry trends while building a strong foundation in core principles.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Call to Action -->
-            <div class="text-center bg-gradient-to-r from-primary to-secondary rounded-3xl p-12 text-white">
-                <h2 class="text-3xl font-inter font-bold mb-4">Let's Build Something Amazing Together</h2>
-                <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-                    I'm always excited to discuss new opportunities, collaborate on interesting projects, or simply connect with fellow technology enthusiasts.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="project_showcase_portfolio.html" class="btn-accent hover-lift inline-flex items-center justify-center px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300">
-                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-                        </svg>
-                        View My Work
-                    </a>
-                    
-                    <a href="javascript:void(0)" onclick="openContact()" class="border-2 border-secondary-200 text-secondary-100 hover:bg-white hover:text-primary inline-flex items-center justify-center px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-300 hover-lift">
-                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                        </svg>
-                        Get In Touch
-                    </a>
+                <div class="space-y-2">
+                    <h3 class="font-bold text-white">Academic Details</h3>
+                    <p class="text-slate-400 text-sm">College: Kongu Engineering College, Perundurai</p>
+                    <p class="text-slate-400 text-sm">Degree: B.Sc. Information Systems (2023 - 2026)</p>
+                    <p class="text-slate-400 text-sm">CGPA: <strong class="text-emerald-400">7.98</strong></p>
                 </div>
             </div>
         </div>
-    </section>
 
-    <!-- JavaScript for Interactions -->
-    <script>
-        // Mobile Menu Toggle
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Contact Function
-        function openContact() {
-            // Create contact modal or redirect to contact section
-            alert('Contact functionality would open here - could be a modal, contact form, or redirect to contact page');
-        }
-
-        // Smooth scrolling for navigation
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Navbar scroll effect
-        window.addEventListener('scroll', () => {
-            const nav = document.querySelector('nav');
-            if (window.scrollY > 50) {
-                nav.classList.add('bg-white/98');
-                nav.classList.remove('bg-white/95');
-            } else {
-                nav.classList.add('bg-white/95');
-                nav.classList.remove('bg-white/98');
-            }
-        });
-
-        // Timeline animation on scroll
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        // Observe timeline items and cards
-        document.addEventListener('DOMContentLoaded', () => {
-            const timelineItems = document.querySelectorAll('.hover-lift');
-            timelineItems.forEach(item => {
-                item.style.opacity = '0';
-                item.style.transform = 'translateY(20px)';
-                item.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
-                observer.observe(item);
-            });
-        });
-    </script>
+        <div class="text-center pt-8 border-t border-slate-800">
+            <a href="../../index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition-all">
+                <i class="fas fa-arrow-left"></i> Back to Main Portfolio
+            </a>
+        </div>
+    </main>
 </body>
 </html>
